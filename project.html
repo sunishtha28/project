@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>new project</title>
+
+<style>
+*{
+ margin:0;
+ padding:0;
+ box-sizing:border-box;
+}
+
+body{
+font-family:Arial, sans-serif;
+background:#141414;
+ color:white;
+}
+
+.navbar{
+ display:flex;
+ justify-content:space-between;
+align-items:center;
+padding:15px 30px;
+background:black;
+position:sticky;
+top:0;
+z-index:100;
+}
+
+.logo{
+ color:#e50914;
+ font-size:32px;
+ font-weight:bold;
+}
+
+.nav-links a{
+color:white;
+ text-decoration:none;
+ margin-left:20px;
+}
+
+.signin-btn{
+background:#e50914;
+ color:white;
+ padding:8px 16px;
+ border-radius:5px;
+ text-decoration:none;
+}
+
+.hero{
+height:80vh;
+background:url("https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=1600&q=80");
+ background-size:cover;
+background-position:center;
+display:flex;
+ flex-direction:column;
+justify-content:center;
+padding-left:50px;
+ position:relative;
+}
+
+.hero::before{
+content:"";
+ position:absolute;
+ top:0;
+ left:0;
+ width:100%;
+  height:100%;
+ background:rgba(0,0,0,0.6);
+}
+
+.hero-content{
+    position:relative;
+    z-index:2;
+}
+
+.hero h1{
+    font-size:60px;
+    margin-bottom:15px;
+}
+
+.hero p{
+    max-width:600px;
+    margin-bottom:20px;
+    font-size:18px;
+}
+
+.hero-buttons button{
+    padding:12px 25px;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+    font-size:16px;
+    margin-right:10px;
+}
+
+.play-btn{
+    background:white;
+}
+
+.info-btn{
+    background:gray;
+    color:white;
+}
+
+.row{
+    padding:20px 30px;
+}
+
+.row h2{
+    margin-bottom:15px;
+}
+
+.movies{
+    display:flex;
+    gap:15px;
+    overflow-x:auto;
+}
+
+.movie-card{
+    min-width:200px;
+    text-align:center;
+}
+
+.movie-card img{
+    width:200px;
+    height:120px;
+    object-fit:cover;
+    border-radius:5px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.movie-card img:hover{
+    transform:scale(1.08);
+}
+
+.movie-card p{
+    margin-top:8px;
+}
+
+
+
+footer{
+    text-align:center;
+    padding:30px;
+    color:gray;
+}
+</style>
+
+</head>
+<body>
+
+
+<div class="navbar" id="navbar">
+    <div class="logo">NETFLIX</div>
+
+<div class="nav-links">
+<a href="#">Home</a>
+ <a href="#">TV Shows</a>
+ <a href="#">Movies</a>
+  <a href="#">My List</a>
+  </div>
+ <a href="#" class="signin-btn" id="signinBtn">Sign In</a>
+</div>
+
+<div class="hero">
+    <div class="hero-content">
+ <h1>Crimson Horizon</h1>
+ <p>
+When a covert operative uncovers a conspiracy reaching the highest
+ levels of power, she must choose between loyalty and the truth.
+  </p>
+ <div class="hero-buttons">
+ <button class="play-btn" id="playBtn">▶ Play</button>
+ <button class="info-btn" id="infoBtn">ℹ More Info</button>
+ </div>
+
+    </div>
+
+</div>
+
+
+<div class="row">
+ <h2>Trending Now</h2>
+ <div class="movies">
+
+ <div class="movie-card">
+ <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=300&q=80">
+ <p>Stranger Things</p>
+</div>
+
+ <div class="movie-card">
+ <img src="https://images.unsplash.com/photo-1542204165-65bf26472b9b?w=300&q=80">
+ <p>Wednesday</p>
+ </div>
+<div class="movie-card">
+<img src="https://images.unsplash.com/photo-1518929458119-e5bf444c30f4?w=300&q=80">
+ <p>Money Heist</p>
+</div>
+
+ <div class="movie-card">
+<img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?w=300&q=80">
+ <p>Dark</p>
+ </div>
+
+<div class="movie-card">
+ <img src="https://images.unsplash.com/photo-1517602302552-471fe67acf66?w=300&q=80">
+            <p>The Witcher</p>
+</div>
+
+    </div>
+
+</div>
+
+<!-- New Releases -->
+<div class="row">
+
+ <h2>New Releases</h2>
+
+<div class="movies">
+<div class="movie-card">
+ <img src="https://images.unsplash.com/photo-1496337589254-7e19d01cec44?w=300&q=80">
+ <p>Extraction</p>
+ </div>
+  <div class="movie-card">
+ <img src="https://images.unsplash.com/photo-1485962398705-ef6a13c41e8c?w=300&q=80">
+ <p>Red Notice</p>
+</div>
+<div class="movie-card">
+            <img src="https://images.unsplash.com/photo-1517649763962-0c623066013b?w=300&q=80">
+ <p>Bird Box</p>
+</div>
+ <div class="movie-card">
+<img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?w=300&q=80">
+  <p>Army of Dead</p>
+ </div>
+  <div class="movie-card">
+ <img src="https://images.unsplash.com/photo-1574267432553-4b4628081c31?w=300&q=80">
+ <p>Rebel Moon</p>
+ </div>
+
+</div>
+
+</div>
+
+
+<div class="row">
+
+<h2>Popular on Netflix</h2>
+
+<div class="movies">
+
+<div class="movie-card">
+<img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?w=300&q=80">
+<p>Lucifer</p>
+</div>
+
+<div class="movie-card">
+ <img src="https://images.unsplash.com/photo-1505686994434-e3cc5abf1330?w=300&q=80">
+<p>Ozark</p>
+</div>
+
+<div class="movie-card">
+ <img src="https://images.unsplash.com/photo-1465101162946-4377e57745c3?w=300&q=80">
+ <p>Narcos</p>
+ </div>
+
+ <div class="movie-card">
+<img src="https://images.unsplash.com/photo-1500964757637-c85e8a162699?w=300&q=80">
+<p>You</p>
+ </div>
+
+<div class="movie-card">
+ <img src="https://images.unsplash.com/photo-1499856871958-5b9627545d1a?w=300&q=80">
+ <p>Peaky Blinders</p></div>
+</div>
+
+</div>
+
+  <div style="text-align:center; padding:20px;">
+    <h3 id="watchCount">Movies Watched: 0</h3>
+</div>
+
+
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
